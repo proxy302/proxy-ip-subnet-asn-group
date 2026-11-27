@@ -1,0 +1,13 @@
+# One proxy per line. Documentation addresses (RFC 5737, RFC 2544, RFC 3849), not real proxies.
+192.0.2.10:8000:user1:pass1
+192.0.2.77:8000:user2:pass2
+http://user3:pass3@198.51.100.4:8080
+socks5h://user4:p%23ss4@198.51.100.200:1080
+user5:pass5@203.0.113.9:3128
+203.0.113.8:3128:user6:pass6
+198.18.4.20:8000
+198.18.5.21
+198.18.4.20:8001:user8:pass#8   # same IP as line 8, other port
+[2001:db8:10::5]:8000
+2001:db8:10::99
+2001:db8:77::1
